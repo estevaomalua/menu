@@ -78,7 +78,7 @@ span#burguer{
     text-align: center;
 }
 span#burguer:hover{
-    background-color: #ffff;
+    background-color: #dfdfdf;
     color: #6e6a6a;
 }
 
